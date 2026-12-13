@@ -51,15 +51,12 @@
                             <td>$<?php echo number_format((float)$book['Price'], 2); ?></td> 
                             <td><?php echo htmlspecialchars($book['Stock']); ?></td> 
                             <td> 
-                                <form action="index.php" method="POST"> 
-                                    <input type="hidden" name="action" value="add"> 
-                                    <input type="hidden" name="book_id" 
-                                           value="<?php echo (int)$book['BookID']; ?>"> 
-                                    <input type="hidden" name="quantity" value="1"> 
-                                    <button type="submit" class="cart-button"> 
-                                        Add to Cart 
-                                    </button> 
-                                </form> 
+                                <form method="POST" action="index.php"> 
+    <input type="hidden" name="action" value="add"> 
+    <input type="hidden" name="book_id" value="<?php echo $book['BookID']; ?>"> 
+    <input type="number" name="quantity" value="1" min="1" max="<?php echo (int)$book['Stock']; ?>"> 
+    <button type="submit">Add to Cart</button> 
+</form>  
                             </td> 
                         </tr> 
                     <?php endforeach; ?> 

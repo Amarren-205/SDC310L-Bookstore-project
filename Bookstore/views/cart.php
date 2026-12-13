@@ -96,13 +96,9 @@
                     $<?php echo number_format($totals['total'], 2); ?> 
                 </h3> 
  
-                <form action="index.php" method="POST" 
-                      onsubmit="return confirm('Are you sure you want to complete checkout?');"> 
-                    <input type="hidden" name="action" value="checkout"> 
-                    <button type="submit" class="checkout-button"> 
-                        Checkout 
-                    </button> 
-                </form> 
+                <a href="index.php?page=checkout" class="checkout-button">
+                    Proceed to Checkout
+                    </a> 
             </section> 
  
         <?php else: ?> 
@@ -112,8 +108,8 @@
         <?php endif; ?> 
  
         <p> 
-            <a href="index.php" class="continue-link"> 
-                Continue Shopping 
+            <a href="index.php" class="continue-shopping">
+                Continue Shopping
             </a> 
         </p> 
  
