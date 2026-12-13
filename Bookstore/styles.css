@@ -17,7 +17,6 @@ header {
  
 header h1 { 
     margin-bottom: 10px; 
-    font-size: 32px; 
 } 
  
 header p { 
@@ -53,7 +52,7 @@ main h2 {
     color: #51266f; 
 } 
  
-/* Book Table */ 
+/* Tables */ 
 table { 
     width: 100%; 
     border-collapse: collapse; 
@@ -79,6 +78,101 @@ tr:hover {
     background-color: #eadcf3; 
 } 
  
+/* Buttons */ 
+button { 
+    border: none; 
+    border-radius: 5px; 
+    padding: 9px 13px; 
+    cursor: pointer; 
+    font-size: 14px; 
+} 
+ 
+.cart-button { 
+    background-color: #8051a0; 
+    color: white; 
+} 
+ 
+.cart-button:hover { 
+    background-color: #62347f; 
+} 
+ 
+.remove-button { 
+    background-color: #b44c66; 
+    color: white; 
+} 
+ 
+.remove-button:hover { 
+    background-color: #92364e; 
+} 
+ 
+.checkout-button { 
+    background-color: #51266f; 
+    color: white; 
+    padding: 12px 25px; 
+    font-size: 16px; 
+} 
+ 
+.checkout-button:hover { 
+    background-color: #351749; 
+} 
+ 
+/* Quantity Input */ 
+input[type="number"] { 
+    width: 55px; 
+    padding: 7px; 
+    border: 1px solid #cbb8d9; 
+    border-radius: 4px; 
+} 
+ 
+/* Cart Forms */ 
+.inline-form { 
+    display: flex; 
+    align-items: center; 
+    gap: 8px; 
+    flex-wrap: wrap; 
+} 
+ 
+td small { 
+    display: block; 
+    margin-top: 5px; 
+    color: #715d7e; 
+} 
+ 
+/* Order Summary */ 
+.order-totals { 
+    background-color: #f5eff9; 
+    border: 1px solid #ded1e8; 
+    border-radius: 8px; 
+    padding: 20px; 
+    margin-top: 25px; 
+    max-width: 400px; 
+    margin-left: auto; 
+} 
+ 
+.order-totals h2 { 
+    margin-top: 0; 
+} 
+ 
+.order-totals h3 { 
+    color: #51266f; 
+    border-top: 1px solid #cbb8d9; 
+    padding-top: 15px; 
+} 
+ 
+/* Links */ 
+.continue-link { 
+    color: #684087; 
+    font-weight: bold; 
+} 
+ 
+/* Success Message */ 
+.success-message { 
+    background-color: #e5f4e8; 
+    color: #245c32; 
+    padding: 12px; 
+    border-radius: 5px; 
+} 
+ 
 /* Footer */ 
 footer { 
     background-color: #51266f; 
@@ -86,4 +180,24 @@ footer {
     text-align: center; 
     padding: 15px; 
     margin-top: 30px; 
+} 
+ 
+/* Smaller Screens */ 
+@media (max-width: 700px) { 
+    main { 
+        margin: 15px; 
+        padding: 15px; 
+    } 
+ 
+    table { 
+        font-size: 13px; 
+    } 
+ 
+    th, td { 
+        padding: 7px; 
+    } 
+ 
+    .order-totals { 
+        margin-left: 0; 
+    } 
 } 
