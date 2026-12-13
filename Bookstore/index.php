@@ -1,15 +1,8 @@
-<header> 
-    <h1>Online Bookstore</h1> 
-    <p>Welcome to our bookstore!</p> 
-</header> 
+<?php 
+
+//Main entry point for the Bookstore application. 
  
-<main> 
-    <h2>Book Catalog</h2> 
-    <p>This page is currently under construction.</p> 
+require_once __DIR__ . '/controllers/BookController.php'; 
  
-    <a href="views/cart.php">View Shopping Cart</a> 
-</main> 
- 
-<footer> 
-    <p>Online Bookstore Application</p> 
-</footer>
+require_once __DIR__ . '/views/catalog.php'; 
+?> 

@@ -1,9 +1,89 @@
-body { font-family: Arial, sans-serif;margin: 0;padding: 0;background-color: #f4f4f4;color: #333;} 
-
-header { background-color: #333;color: white;text-align: center;padding: 25px;} 
-
-main { background-color: white;margin: 40px auto;padding: 30px;max-width: 800px;text-align: center;border-radius: 8px;} 
-
-a { display: inline-block;margin-top: 15px;color: #0066cc;} 
-
-footer { text-align: center;padding: 15px;} 
+/* General Page Styling */ 
+body { 
+    font-family: Arial, sans-serif; 
+    margin: 0; 
+    padding: 0; 
+    background-color: #f5f0fa; 
+    color: #30243b; 
+} 
+ 
+/* Header */ 
+header { 
+    background-color: #51266f; 
+    color: white; 
+    text-align: center; 
+    padding: 30px; 
+} 
+ 
+header h1 { 
+    margin-bottom: 10px; 
+    font-size: 32px; 
+} 
+ 
+header p { 
+    color: #e9d9f5; 
+} 
+ 
+header a { 
+    display: inline-block; 
+    margin-top: 10px; 
+    padding: 10px 18px; 
+    background-color: #a77ac5; 
+    color: white; 
+    text-decoration: none; 
+    border-radius: 5px; 
+} 
+ 
+header a:hover { 
+    background-color: #8d5bad; 
+} 
+ 
+/* Main Content */ 
+main { 
+    background-color: white; 
+    margin: 30px auto; 
+    padding: 25px; 
+    max-width: 1200px; 
+    border-radius: 8px; 
+    overflow-x: auto; 
+    box-shadow: 0 3px 10px rgba(60, 30, 80, 0.10); 
+} 
+ 
+main h2 { 
+    color: #51266f; 
+} 
+ 
+/* Book Table */ 
+table { 
+    width: 100%; 
+    border-collapse: collapse; 
+    margin-top: 20px; 
+} 
+ 
+th, td { 
+    border: 1px solid #ded1e8; 
+    padding: 12px; 
+    text-align: left; 
+} 
+ 
+th { 
+    background-color: #684087; 
+    color: white; 
+} 
+ 
+tr:nth-child(even) { 
+    background-color: #f5eff9; 
+} 
+ 
+tr:hover { 
+    background-color: #eadcf3; 
+} 
+ 
+/* Footer */ 
+footer { 
+    background-color: #51266f; 
+    color: white; 
+    text-align: center; 
+    padding: 15px; 
+    margin-top: 30px; 
+} 
